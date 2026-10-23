@@ -1,0 +1,14 @@
+# Android / Gradle
+*.apk
+*.aab
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+# PlatformIO
+.pio/
+.vscode/
+# OS
+.DS_Store
+Thumbs.db
